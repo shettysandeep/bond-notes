@@ -7,12 +7,12 @@ draft: "false"
 topic: "learn"
 ---
 
-A bond's `duration` measures two things.
+A bond's `duration` measures two things:
 
-1. the response of a bond's price to changes in interest rate.
-2. the number of years by when you would have recovered your investment.
+1. how much the bond's price changes in response to changes in the interest rate.
+2. the number of years you have to wait to recover your invested amount.
 
-Duration from RBI's NDS-OM platform (Dec 8, 2026).
+Here is some data from RBI's NDS-OM platform (Dec 8, 2026).
 
 | Bond          | Price | Yield | Duration |
 | ------------- | ----- | ----- | -------- |
@@ -20,8 +20,8 @@ Duration from RBI's NDS-OM platform (Dec 8, 2026).
 | 06.98 GS 2036 | 97.92 | 7.24  | 7.00     |
 | 07.06 GS 2041 | 96.81 | 7.41  | 9.02     |
 
-Here we have 3 bonds of different tenure: 5, 10, and 15- years. The duration is
-shown in the last column and its unit is "years".
+We have 3 bonds with 5, 10, and 15-years to maturity as of 2026. The duration
+for each is shown in the last column and its unit is in "years".
 
 A duration of 4.08 (on the 5-year bond, 06.53 GS 2031
 ) is interpreted as:
@@ -32,15 +32,16 @@ A duration of 4.08 (on the 5-year bond, 06.53 GS 2031
 
 > Similarly, for the 10-year benchmark the duration is 5.98 implying that a change
 > in interest rate will change the price of the benchmark by ~5.98 percent and
-> will take about 6 years to recover your investments.
+> will take about 6 years to recover the invested amount.
 
 Duration changes with time to maturity, coupon rate, and yield (price.) As you
 can see in the table above, the longer the bond's life the higher the duration, that is, the higher
-its sensitivity to interest rates.
+the sensitivity to interest rates.
 
-You leverage high duration of longer dated bonds if you have a view on interest rates. if you are expecting it to fall, you can
+You leverage high duration of longer dated bonds if you have a view on interest rates.
+If one is expecting interest rates to fall, one can
 leverage a long dated bonds to make a capital gain. As bond prices are
 inversely related to interest rates, a decline in interest rates will raise the
-bond prices. If you have a long dated bond with a large duration you can sell in
-an low interest environment to make a gain. However, it is important to check liquidity in the long
+bond prices on longer dated bond more than a short term bond. So, if one is invested in a long dated bond with a large duration one can sell it in
+a low interest environment to make a gain. However, it is important to check liquidity in the long
 dated bonds. In the indian bond markets for retail this liquidity is very thin.
