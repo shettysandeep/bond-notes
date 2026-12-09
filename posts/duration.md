@@ -1,9 +1,9 @@
 ---
 title: "Understanding bond duration"
-date: "2026-07-29"
+date: "2026-12-08"
 tags: ["bond", "duration"]
 excerpt: "measures sensitivity to interest rate changes"
-draft: "true"
+draft: "false"
 topic: "learn"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "AI bond issuances"
 author: "sandeep"
-date: "2026-09-12"
+date: "2026-12-09"
 draft: "false"
 excerpt: "Local and foreign currency borrowing"
 ---
