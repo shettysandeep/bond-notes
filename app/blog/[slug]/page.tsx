@@ -4,7 +4,7 @@ import ReactMarkdown from "react-markdown";
 //import posts from '../../../data/posts.json';
 import { getSortedPostsData } from "@/data/extract";
 //import markdownToHtml from '@/lib/markdownToHtml';
-
+import remarkGfm from "remark-gfm";
 const posts = getSortedPostsData();
 
 interface Props {
@@ -41,7 +41,9 @@ export default async function PostPage({ params }: Props) {
           </h1>
         </header>
         <div className="text-lg font-sans prose text-gray-700 leading-relaxed">
-          <ReactMarkdown>{post.content}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>
+            {post.content}
+          </ReactMarkdown>
         </div>
       </article>
     </main>
